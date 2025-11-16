@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>My website</title>
+<style>
+body {
+    background-color: #FDE2E4;
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    color: #E75480;
+    margin-left: 20px;
+}
+a {
+    color: #4B3621;
+}
+h2 {
+    color: #E75480;
+}
+h3 {
+    color: #E75480;
+}
+p {
+    text-align: center;
+    color: #8B5A2B;
+}
+ul {
+    color: #654321;
+}
+
+/* Menu styling */
+.menu {
+    background-color: #E75480;
+    padding: 10px;
+    text-align: center;
+}
+.menu ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+.menu ul li {
+    display: inline-block;
+    position: relative;
+}
+.menu ul li a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 15px;
+    display: block;
+    font-size: 18px;
+}
+.menu ul li a:hover {
+    color: #FDE2E4;
+    background: #E75480;
+}
+
+/* dropdown menu hidden by default */
+.menu ul li ul {
+    display: none;
+    position: absolute;
+    background: #E75480;
+    padding: 0;
+     margin: 0;
+    list-style: none;
+    min-width: 150px;
+}
+
+/* show dropdown when hover */
+.menu ul li:hover ul {
+    display: block;
+}
+.menu ul li ul li {
+    display: block;
+    text-align: left;
+}
+ h2 {
+      text-align: center;
+      color: #d63384;
+      margin-bottom: 40px;
+    }
+
+    .product-container {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    .product {
+      background: #ffffff;
+      border-radius: 15px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      width: 220px;
+      text-align: center;
+      padding: 15px;
+      transition: transform 0.3s ease;
+    }
+
+    .product:hover {
+      transform: translateY(-5px);
+    }
+
+    .product img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 10px;
+    }
+
+    .product h3 {
+      margin: 10px 0 5px;
+      color: #333;
+    }
+
+    .product p {
+      color: #555;
+      font-size: 14px;
+      line-height: 1.5;
+    }
+ 
+
+ 
+
+
+</style>
+</head>
+<body>
+
+<!-- Navigation Menu -->
+<div class="menu">
+  <ul>
+    <li>
+      <a href="index.html">Home ▾</a>
+      <ul>
+	  
+        <li><a href="#">beauty</a></li>
+        <li><a href="#">cosmetics</a></li>
+        <li><a href="#">skin-care</a></li>
+		</ul>
+     </li>
+    <li><a href="about us.html">About Us</a></li>
+    <li><a href="services.html">Services</a></li>
+	<li><a href="Best selling products.html">Best selling products</a></li>
+    <li><a href="contact us.html">Contact Us</a></li>
+  </ul>
+</div>
+
+</div>
+ <h2> Best Selling Products </h2>
+
+  <div class="product-container">
+    <div class="product">
+      <img src="images/cream.jpg" alt="Product 1">
+      <h3>Hydra Glow Serum</h3>
+      <p>Boosts hydration instantly.<br>Leaves skin radiant and soft.<br>Perfect for daily glow!</p>
+    </div>
+
+    <div class="product">
+      <img src="images/mask.jpg" alt="Product 2">
+      <h3>Best face wash</h3>
+      <p>Deep cleans pores gently.<br>Removes dirt & oil.<br>Gives a smooth finish.</p>
+    </div>
+
+    <div class="product">
+      <img src="images/dust.jpeg" alt="Product 3">
+      <h3>Cleanser</h3>
+      <p>Brightens dull skin.<br>Reduces dark spots.<br>Makes skin fresh andeven.</p>
+    </div>
+
+    <div class="product">
+      <img src="images/nice.jpg" alt="Product 4">
+      <h3>hand cream</h3>
+      <p>Fights acne fast.<br>Reduces redness and marks.<br>Soothes and clears skin.</p>
+    </div>
+
+    <div class="product">
+      <img src="images/toner.jpg" alt="Product 5">
+      <h3>sleeping mask</h3>
+      <p>Instant glow anytime.<br>Hydrates and refreshes skin.<br>Light and dewy finish.</p>
+    </div>
+
+    <div class="product">
+      <img src="images/pretty.jpeg" alt="Product 6">
+      <h3>Night Repair Cream</h3>
+      <p>Repairs while you sleep.<br>Improves texture & tone.<br>Wake up glowing!</p>
+    </div>
+  </div>
+  </body>
+  </html>
+

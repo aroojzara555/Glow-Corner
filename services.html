@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Shopping Mall</title>
+  <style>
+    body {
+      background-color: #FDE2E4;
+      font-family: Arial, sans-serif;
+    }
+
+    h1 {
+      color: #E75480;
+      margin-left: 20px;
+    }
+    a {
+      color: #4B3621;
+    }
+    h2, h3 {
+      color: #E75480;
+    }
+    p {
+      text-align: center;
+      color: #8B5A2B;
+    }
+    ul {
+      color: #654321;
+    }
+
+    /* Menu styling */
+      .menu {
+      background-color: #E75480;
+      padding: 10px;
+      text-align: center;
+    }
+
+    .menu ul {
+      list-style-type: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .menu ul li {
+      display: inline-block;
+      position: relative;
+    }
+
+    .menu ul li a {
+      color: white;
+      text-decoration: none;
+      padding: 10px 15px;
+      display: block;
+      font-size: 18px;
+    }
+
+    .menu ul li a:hover {
+      color: #FDE2E4;
+      background: #E75480;
+    }
+ /* Dropdown menu hidden by default */
+    .menu ul li ul {
+      display: none;
+      position: absolute;
+      background: #E75480;
+      padding: 0;
+      margin: 0;
+      list-style: none;
+      min-width: 150px;
+    }
+
+    /* Show dropdown when hover */
+    .menu ul li:hover ul {
+      display: block;
+    }
+
+    .menu ul li ul li {
+      display: block;
+      text-align: left;
+    }
+  </style>
+</head>
+<body>
+
+<!-- Navigation Menu -->
+<div class="menu">
+  <ul>
+    <li>
+       <a href="index.html">Home ▾</a>
+      <ul>
+        <li><a href="#">Beauty</a></li>
+        <li><a href="#">Cosmetics</a></li>
+        <li><a href="#">Skin-care</a></li>
+      </ul>
+    </li>
+
+    <li><a href="about us.html">About Us</a></li>
+
+    <li>
+      <a href="services.html">Services ▾</a>
+      <ul>
+        <li><a href="#">Glass Skin Treatment</a></li>
+        <li><a href="#">Hydra Facial</a></li>
+        <li><a href="#">Soft Glam Look</a></li>
+      </ul>
+    </li>
+	
+	<li><a href="Best selling products.html">Best selling products</a></li>
+    <li><a href="contact us.html">Contact Us</a></li>
+  </ul>
+</div>
+
+</body>
+</html>
